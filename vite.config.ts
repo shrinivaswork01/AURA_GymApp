@@ -1,0 +1,10 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  plugins: [react()],
+  define: {
+    // Injects the environment variable into the source code during build
+    'process.env.API_KEY': JSON.stringify(process.env.API_KEY)
+  }
+});

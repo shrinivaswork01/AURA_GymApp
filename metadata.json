@@ -1,0 +1,7 @@
+{
+  "name": "Aura Fitness",
+  "description": "A premium, minimal gym tracking application with AI-powered workout and diet planning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
